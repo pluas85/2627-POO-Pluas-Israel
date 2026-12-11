@@ -2,9 +2,9 @@
 
 ## Datos del estudiante
 
-- **Universidad:** __________________________________________
-- **Nombre del estudiante:** _________________________________
-- **Curso:** ________________________________________________
+- **Universidad:** UEA (Universidad Estatal Amazónica)
+- **Nombre del estudiante:** Pluas Lombeida Israel Efrain
+- **Semestre:** 2 Nivel "C"
 - **Nombre de la tarea:** Comparación entre Programación Tradicional y Programación Orientada a Objetos en Python
 
 ## Descripción
